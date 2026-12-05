@@ -9,3 +9,11 @@ La connexion crée le profil coach si nécessaire. Les séances sont envoyées v
 Test : se connecter avec le compte confirmé, choisir U18 / Fort / 10 joueurs / Pick and roll, générer, vérifier le label Généré par Gemini, ouvrir les animations, enregistrer, se déconnecter et revenir dans l'historique. En cas d'erreur, vérifier Logs de generate-training et le modèle GEMINI_MODEL. Ne pas transmettre de mot de passe ni de clé secrète.
 
 V5 : tableau tactique par action, identifiants Gemini conservés, départs pointillés, flèches distinctes, animation sur demande et durée de trame. Aucun changement SQL ni Edge Function. Les données Gemini existantes ne sont pas corrigées automatiquement.
+
+## V6 — lecteur de démonstrations tactiques
+- Lecture continue, mise en pause, défilement, vitesse et chapitres.
+- Joueurs illustrés orientés suivant le déplacement, couleurs attaque/défense, terrain proportionné, trajectoires et ballon synchronisé.
+- Texte et narration française (voix de l'appareil si disponible, désactivée par défaut).
+- Les scénarios locaux et Gemini sont conservés. Une simulation n'est pas une vidéo filmée : le contenu des scénarios reste à valider par le coach, notamment les trajectoires IA.
+- Aucun changement des identifiants de connexion ni des tables Supabase.
+- Tester le rendu dans le navigateur, puis les nouvelles séances IA. Les contrôles de rendu ont été effectués sur une page Chromium de test avec les 65 scénarios locaux et un scénario IA simulé ; pas d'appel réel à Gemini.
